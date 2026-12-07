@@ -1,0 +1,16 @@
+name = "PappusTheorem"
+defaultTargets = ["PappusTheorem"]
+
+[leanOptions]
+pp.unicode.fun = true
+autoImplicit = false
+relaxedAutoImplicit = false
+
+[[require]]
+name = "mathlib"
+rev = "v4.32.0"
+git = "https://github.com/leanprover-community/mathlib4.git"
+
+[[lean_lib]]
+name = "PappusTheorem"
+roots = ["ProjectivePlane", "Pappus"]
